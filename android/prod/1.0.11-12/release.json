@@ -1,0 +1,10 @@
+{
+  "platform": "android",
+  "channel": "prod",
+  "versionCode": 12,
+  "versionName": "1.0.11",
+  "downloadUrl": "https://github.com/Everlume-labs/PhotoMemory-release/releases/download/android-prod-v1.0.11-12/photomemory.apk",
+  "sha256": "1bb1063d54efc131f7d94dc8f73ea28fe5c80231ba4f4284f51b7fbf6db18f9b",
+  "releaseNotes": "关于页仅显示用户可见版本号，不再展示内部构建号。\n\nThe About page shows only the app version, without the internal build number.",
+  "sourceCommit": "83722a9f575e17269d10bdea7eddb6f6cde633a8"
+}
